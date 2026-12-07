@@ -1,2 +1,7 @@
 .tgcloud/
 node_modules/
+dist/
+dist-mock/
+.env.local
+.env.*.local
+legacy/
